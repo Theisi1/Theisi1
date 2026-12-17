@@ -1,77 +1,50 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Isaac%20Gonz%C3%A1lez&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Ingenier%C3%ADa%20en%20Sistemas%20%7C%20EPN%20Ecuador&descAlignY=58&descColor=a8d8ea&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=12304F&height=150&text=Isaac%20Gonz%C3%A1lez&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Ingenier%C3%ADa%20en%20Sistemas%20%C2%B7%20Escuela%20Polit%C3%A9cnica%20Nacional&descSize=17&descAlignY=68&descColor=b9c8dc" width="100%"/>
 
 </div>
 
-Estudio Ingeniería en Sistemas en la Escuela Politécnica Nacional, en Quito.
+## Perfil
 
-Casi todo lo que subo aquí son trabajos de la universidad: métodos numéricos, bases de datos, programación y un servidor HTTP en C. Fuera de clase armo cosas para mí, sobre todo un sistema que une mi PC, mi celular y un servidor que tengo en casa, y una app para organizar el armario.
-
----
-
-## Lo que tengo entre manos
-
-- **Wisu**: mi sistema personal (notas, agenda, finanzas, avisos entre dispositivos). Python con FastAPI en el servidor y una web instalable como app. Es privado por ahora.
-- **[Wise Outfits](https://wiseoutfits.com)**: app para subir fotos de tu ropa y armar outfits con lo que ya tienes, según el clima. Está en beta cerrada.
-
-## En clase este semestre
-
-Computación distribuida (XDR, Protocol Buffers, Kerberos, PKI), aprendizaje automático (el algoritmo EM, que programé en C) y redes.
+Estudio Ingeniería en Sistemas en la Escuela Politécnica Nacional (EPN), en Quito, Ecuador. Mis repositorios públicos reúnen principalmente **trabajos académicos** de métodos numéricos, bases de datos, programación y desarrollo web. De forma paralela desarrollo **proyectos personales** que resuelven necesidades propias: un sistema que integra mis dispositivos y una aplicación para organizar el armario.
 
 ---
 
-## Con qué trabajo
+## Proyectos en desarrollo
 
-<div align="center">
+| Proyecto | Propósito | Tecnologías | Estado |
+|---|---|---|---|
+| **Wisu** | Sistema personal que une la PC, el celular, la tablet y un servidor propio: notas, agenda, finanzas y avisos entre dispositivos | Python, FastAPI, SQLite, Docker | Repositorio privado |
+| **[Wise Outfits](https://wiseoutfits.com)** | Organización del armario y generación de outfits según el clima y la ocasión | Python, FastAPI, PostgreSQL, React | Beta cerrada |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+---
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+## Formación actual
 
-</div>
+- **Computación distribuida:** representación de datos (XDR, Protocol Buffers) y seguridad (Kerberos, PKI).
+- **Aprendizaje automático:** implementación del algoritmo de maximización de la esperanza (EM) en C.
+- **Aplicaciones web:** frameworks modernos de JavaScript y desarrollo de un videojuego con Phaser.
+- **Bases de datos y redes.**
 
 ---
 
 ## Repositorios públicos
 
-| Repositorio | Qué es | Con qué |
+| Repositorio | Descripción | Tecnologías |
 |---|---|---|
-| [minihttpd](https://github.com/Theisi1/minihttpd) | Servidor HTTP escrito desde cero | C |
-| [rescue-lanterns-of-yomi](https://github.com/Theisi1/rescue-lanterns-of-yomi) | Videojuego de plataformas 2D (Aplicaciones Web) | JavaScript, Phaser |
-| [Proyecto-DiscoKaraoke-BD](https://github.com/Theisi1/Proyecto-DiscoKaraoke-BD) | Base de datos para un local de karaoke | MySQL |
+| [minihttpd](https://github.com/Theisi1/minihttpd) | Servidor HTTP implementado desde cero | C |
+| [rescue-lanterns-of-yomi](https://github.com/Theisi1/rescue-lanterns-of-yomi) | Videojuego de plataformas 2D para Aplicaciones Web | JavaScript, Phaser |
+| [Proyecto-DiscoKaraoke-BD](https://github.com/Theisi1/Proyecto-DiscoKaraoke-BD) | Base de datos relacional para un local de karaoke: artistas, álbumes, canciones y géneros | MySQL |
 | [Replicacion_totalBBDD](https://github.com/Theisi1/Replicacion_totalBBDD) | Replicación completa entre bases de datos | Python |
 | [study-platform](https://github.com/Theisi1/study-platform) | Plataforma de estudio | TypeScript |
 | [Portafolio](https://github.com/Theisi1/Portafolio) | Talleres y pruebas de Métodos Numéricos | Python, Jupyter, HTML |
 
 ---
 
-## GitHub
+## Tecnologías
 
-<div align="center">
+**Lenguajes:** Python, C, Java, JavaScript, TypeScript y SQL.
+**Web y servicios:** HTML, CSS, React y FastAPI.
+**Herramientas:** Linux, Docker, Git y Jupyter.
 
-[![Estadísticas](https://github-readme-stats.vercel.app/api?username=Theisi1&show_icons=true&theme=tokyonight&hide_border=true&locale=es)](https://github.com/Theisi1)
-[![Lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=Theisi1&layout=compact&theme=tokyonight&hide_border=true&locale=es&hide=jupyter%20notebook)](https://github.com/Theisi1)
-
-[![Racha](https://streak-stats.demolab.com?user=Theisi1&theme=tokyonight&hide_border=true&locale=es)](https://git.io/streak-stats)
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
-
-</div>
+**Idiomas:** español (nativo) e inglés.
